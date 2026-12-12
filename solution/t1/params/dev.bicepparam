@@ -1,5 +1,5 @@
 // Template T1 parameters for the "dev" environment. Every solution-specific value is read from the deploy job's
-// environment (the GitHub environment "dev" variables, set by the environment owner), never from the solution
+// environment (from the engine's deploy values for "dev", which deploy.yml asks the gate for and checks), never from the solution
 // repository or the artifact. Nothing here is secret.
 using '../main.bicep'
 
